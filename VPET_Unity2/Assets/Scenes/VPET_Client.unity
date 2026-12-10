@@ -25,7 +25,7 @@ RenderSettings:
   m_AmbientGroundColor: {r: 0.03382353, g: 0.03382353, b: 0.03382353, a: 0.05}
   m_AmbientIntensity: 0.05
   m_AmbientMode: 3
-  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SubtractiveShadowColor: {r: 0.5582503, g: 0.5738042, b: 0.6132076, a: 1}
   m_SkyboxMaterial: {fileID: 0}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
@@ -68,7 +68,7 @@ LightmapSettings:
     m_TextureCompression: 0
     m_FinalGather: 0
     m_FinalGatherFiltering: 1
-    m_FinalGatherRayCount: 1024
+    m_FinalGatherRayCount: 256
     m_ReflectionCompression: 2
     m_MixedBakeMode: 1
     m_BakeBackend: 0
@@ -156,17 +156,17 @@ MonoBehaviour:
   m_MoveRepeatDelay: 0.5
   m_MoveRepeatRate: 0.1
   m_XRTrackingOrigin: {fileID: 0}
-  m_ActionsAsset: {fileID: -944628639613478452, guid: a90242eb084c63445a29db83c2567c8a, type: 3}
-  m_PointAction: {fileID: -2398977727886834574, guid: a90242eb084c63445a29db83c2567c8a, type: 3}
+  m_ActionsAsset: {fileID: 0}
+  m_PointAction: {fileID: 0}
   m_MoveAction: {fileID: 0}
-  m_SubmitAction: {fileID: 3501583898488472335, guid: a90242eb084c63445a29db83c2567c8a, type: 3}
-  m_CancelAction: {fileID: -2733100446518212118, guid: a90242eb084c63445a29db83c2567c8a, type: 3}
-  m_LeftClickAction: {fileID: -6905252015152794738, guid: a90242eb084c63445a29db83c2567c8a, type: 3}
-  m_MiddleClickAction: {fileID: -6254356270666264090, guid: a90242eb084c63445a29db83c2567c8a, type: 3}
-  m_RightClickAction: {fileID: 4528473812601502359, guid: a90242eb084c63445a29db83c2567c8a, type: 3}
-  m_ScrollWheelAction: {fileID: -5192946533559896588, guid: a90242eb084c63445a29db83c2567c8a, type: 3}
+  m_SubmitAction: {fileID: 0}
+  m_CancelAction: {fileID: 0}
+  m_LeftClickAction: {fileID: 0}
+  m_MiddleClickAction: {fileID: 0}
+  m_RightClickAction: {fileID: 0}
+  m_ScrollWheelAction: {fileID: 0}
   m_TrackedDevicePositionAction: {fileID: 0}
-  m_TrackedDeviceOrientationAction: {fileID: 5275272130832771049, guid: a90242eb084c63445a29db83c2567c8a, type: 3}
+  m_TrackedDeviceOrientationAction: {fileID: 0}
   m_DeselectOnBackgroundClick: 1
   m_PointerBehavior: 1
   m_CursorLockBehavior: 0
@@ -275,7 +275,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -309,8 +309,8 @@ Camera:
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
   m_TargetEye: 3
-  m_HDR: 1
-  m_AllowMSAA: 1
+  m_HDR: 0
+  m_AllowMSAA: 0
   m_AllowDynamicResolution: 0
   m_ForceIntoRT: 0
   m_OcclusionCulling: 1
@@ -425,6 +425,50 @@ MonoBehaviour:
     m_Interactions: 
     m_SingletonActionBindings: []
     m_Flags: 0
+--- !u!1 &1388741200
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1388741202}
+  - component: {fileID: 1388741201}
+  m_Layer: 0
+  m_Name: SnowManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1388741201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388741200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be344c0365430354db2359016c0f1542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Snow
+--- !u!4 &1388741202
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388741200}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.63106, y: 0, z: 8.56381}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1672782514
 GameObject:
   m_ObjectHideFlags: 0
@@ -508,7 +552,7 @@ LightingSettings:
   m_ForceWhiteAlbedo: 0
   m_ForceUpdates: 0
   m_FinalGather: 0
-  m_FinalGatherRayCount: 1024
+  m_FinalGatherRayCount: 256
   m_FinalGatherFiltering: 1
   m_PVRCulling: 1
   m_PVRSampling: 1
@@ -544,3 +588,4 @@ SceneRoots:
   - {fileID: 413575433}
   - {fileID: 1331304640}
   - {fileID: 1136079608}
+  - {fileID: 1388741202}
