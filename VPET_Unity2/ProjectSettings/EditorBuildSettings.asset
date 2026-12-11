@@ -17,3 +17,4 @@ EditorBuildSettings:
     com.unity.input.settings: {fileID: 11400000, guid: 8f34375a6a46348e5a846eebda9d4eeb, type: 2}
     com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 979b7c7d424ad19489840e8f6050088d, type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: c5559ddedc02c7443b9802f8e7db8e81, type: 2}
+  m_UseUCBPForAssetBundles: 0
