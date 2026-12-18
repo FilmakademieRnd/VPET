@@ -63,6 +63,7 @@ sysinfo.txt
 !/VPET_Unity2/Assets/TRACER
 !/VPET_Unity2/Assets/Scenes
 !/VPET_Unity2/Assets/Resources
+!/VPET_Unity2/Assets/WebGLTemplates
 /VPET_Unity2/Packages
 !/VPET_Unity2/ProjectSettings
 /VPET_Unity2/UserSettings/*
